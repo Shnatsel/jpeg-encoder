@@ -23,8 +23,7 @@ portable_simd = ["dep:fearless_simd"]
 benchmark = []
 
 [dependencies]
-# Building without std or libm is not released yet: https://github.com/linebender/fearless_simd/pull/453
-fearless_simd = { git = "https://github.com/linebender/fearless_simd", rev = "ea0176e9f3271b5bca16ec94629129ccba77248f", optional = true, default-features = false }
+fearless_simd = { version = "1.4.0", optional = true, default-features = false }
 
 [dev-dependencies]
 jpeg-decoder = { version = "0.3", default-features = false }
